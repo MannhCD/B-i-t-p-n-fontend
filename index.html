@@ -1,0 +1,954 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaleHub - Fashion &amp; Clothing</title>
+    <meta name="description"
+        content="Pure front-end, JavaScript-free edition of the SaleHub fashion store. Auto hero slideshow, lightboxes, modals and selectors built entirely with CSS.">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css"
+        crossorigin="anonymous">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+            <div class="container-fluid page-shell">
+
+                <input type="checkbox" id="navToggle" class="nav-toggle-cb" aria-hidden="true">
+
+                <a class="navbar-brand brand-mark mx-lg-auto order-lg-2" href="#main-content" aria-label="SaleHub home">
+                    <img src="images/logo_350x.png" alt="SaleHub" width="137" height="28">
+                </a>
+
+                <span class="mobile-search-pill" role="search">
+                    <span>What are you looking for?</span>
+                    <span class="icon icon-search"></span>
+                </span>
+
+                <div class="collapse navbar-collapse order-lg-1" id="mainNav">
+                    <ul class="navbar-nav main-menu">
+                        <li class="nav-item"><a class="nav-link active" href="#main-content">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#denim-collection">Pages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#denim-collection">Women</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#denim-collection">Men</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#blog-section">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="header-tools order-lg-3">
+                    <span class="tool-button" role="button" tabindex="0">
+                        <i class="fa-brands fa-sistrix"></i>
+                        <span>Search</span>
+                    </span>
+                    <span class="tool-button d-none d-sm-inline-flex" role="button" tabindex="0">
+                        <i class="fa-regular fa-user"></i>
+                        <span>Account</span>
+                    </span>
+                    <a class="tool-button cart-button" href="#we-love-products" aria-label="My Cart, 0 items">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>My Cart</span>
+                        <strong>0</strong>
+                    </a>
+                </div>
+
+                <label class="navbar-toggler border-0 px-0" for="navToggle" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </label>
+
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="hero-section">
+            <div class="hero-track">
+                <div class="hero-slide active">
+                    <img src="images/slideshow-1_f9506a0f-cd22-46e1-89e6-dfb216eda48b_1920x950.jpg"
+                        alt="Friends wearing denim jackets and sunglasses" fetchpriority="high" decoding="async">
+                </div>
+                <div class="hero-slide">
+                    <img src="images/slideshow-2_c3ff6660-2d9f-4b8c-80af-87508761c9a6_2048x.jpg"
+                        alt="New collection look 2" loading="lazy" decoding="async">
+                </div>
+                <div class="hero-slide">
+                    <img src="images/s-4-1_b1f1486f-a205-466e-868c-43c691e3c3d6_2048x.jpg" alt="New collection look 3"
+                        loading="lazy" decoding="async">
+                </div>
+            </div>
+
+            <div class="hero-copy">
+                <p class="hero-kicker">New collection</p>
+                <h1>
+                    <span class="hero-line-top">Find your</span>
+                    <span class="hero-line-big">Perfect</span>
+                </h1>
+                <p class="hero-subtitle">Uncompromising in style, quality and performance.</p>
+                <a class="arrow-button light-button" href="#denim-collection">Shop the collection</a>
+            </div>
+
+            <div class="hero-dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+
+        <section class="section-space" id="denim-collection">
+            <div class="container-fluid page-shell">
+
+                <div class="section-title">
+                    <h2>Denim Collection</h2>
+                    <p>Explore the best trends for girls and women at SaleHub! Clothes, shoes and cool accessories for a
+                        new season are available now at SaleHub online.</p>
+                </div>
+
+                <div class="row g-4 collection-layout">
+
+                    <div class="col-lg-8">
+                        <article class="image-tile tile-large">
+                            <img src="images/banner_1_1728x.png" alt="Model wearing a black denim jacket" loading="lazy"
+                                decoding="async">
+                            <div class="tile-copy">
+                                <h3>Denim-Jacket</h3>
+                                <p>14 Denim-Jacket Outfits to Live in Now That It Is Fall</p>
+                                <a href="#we-love-products">Shop the collection</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="row g-4 h-100">
+                            <div class="col-sm-6 col-lg-12">
+                                <article class="image-tile tile-small">
+                                    <img src="images/bn-2_676a7adf-ea7b-4fa1-8848-8517abdc2793_900x.jpg"
+                                        alt="Denim mini skirt close up" loading="lazy" decoding="async">
+                                    <div class="tile-copy">
+                                        <h3>Denim mini skirt</h3>
+                                        <a href="#we-love-products">Shop the collection</a>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col-sm-6 col-lg-12">
+                                <article class="image-tile tile-small">
+                                    <img src="images/banner_3_900x.png" alt="Hooded denim jacket from the back"
+                                        loading="lazy" decoding="async">
+                                    <div class="tile-copy">
+                                        <h3>Hooded Denim</h3>
+                                        <p>Subtitle from happy customers</p>
+                                        <a href="#we-love-products">Shop the collection</a>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space pt-0" id="we-love-products">
+            <div class="container-fluid page-shell">
+
+                <div class="section-title compact-title">
+                    <h2>We Love <span aria-hidden="true">&hearts;</span></h2>
+                </div>
+
+                <div class="product-strip">
+                    <div class="row g-4 row-cols-2 row-cols-lg-5">
+
+                        <article class="col">
+                            <a class="product-card" href="#product-1">
+                                <span class="product-media">
+                                    <img src="images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg"
+                                        alt="Eco Aware organic cotton top" loading="lazy" decoding="async">
+                                </span>
+                                <h3>Eco Aware organic cotton top</h3>
+                                <span class="stars" aria-label="4.5 stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star-half-stroke"></i>
+                                </span>
+                                <span class="price">$39.00</span>
+                                <span class="swatches">
+                                    <i class="active swatch"
+                                        data-full="images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg"><img
+                                            src="images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/5_bcff670c-87f8-47c7-a8f5-7aa2b3e8b472_50x50.jpg"><img
+                                            src="images/5_bcff670c-87f8-47c7-a8f5-7aa2b3e8b472_50x50.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/1_5cb5d1e1-2c31-499b-9010-ccac2fecf49e_50x50.jpg"><img
+                                            src="images/1_5cb5d1e1-2c31-499b-9010-ccac2fecf49e_50x50.jpg" alt=""></i>
+                                    <span>+ 3</span>
+                                </span>
+                            </a>
+                        </article>
+
+                        <article class="col">
+                            <a class="product-card" href="#product-2">
+                                <span class="product-media">
+                                    <img src="images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg"
+                                        alt="Eco aware long sleeve blouse" loading="lazy" decoding="async">
+                                </span>
+                                <h3>Eco aware long sleeve blouse</h3>
+                                <span class="stars" aria-label="4.5 stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star-half-stroke"></i>
+                                </span>
+                                <span class="price">$47.00</span>
+                                <span class="swatches">
+                                    <i class="active swatch"
+                                        data-full="images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg"><img
+                                            src="images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/5_f262bbb4-ddec-4217-8446-2ac307e0ad96_50x50.jpg"><img
+                                            src="images/5_f262bbb4-ddec-4217-8446-2ac307e0ad96_50x50.jpg" alt=""></i>
+                                    <i class="swatch" data-full="images/9_50x50.jpg"><img src="images/9_50x50.jpg"
+                                            alt=""></i>
+                                    <span>+ 2</span>
+                                </span>
+                            </a>
+                        </article>
+
+                        <article class="col">
+                            <a class="product-card" href="#product-3">
+                                <span class="product-media">
+                                    <img src="images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"
+                                        alt="Oversized jacket with denim panels" loading="lazy" decoding="async">
+                                </span>
+                                <h3>Oversized jacket with denim panels</h3>
+                                <span class="stars" aria-label="5 stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </span>
+                                <span class="price">$33.00</span>
+                                <span class="swatches">
+                                    <i class="active swatch"
+                                        data-full="images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"><img
+                                            src="images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/1_e35958cd-3f41-4262-85ab-017f8a776679_50x50.jpg"><img
+                                            src="images/1_e35958cd-3f41-4262-85ab-017f8a776679_50x50.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/1_d698b06f-6999-4580-ac7e-b27317b686f4_50x50.jpg"><img
+                                            src="images/1_d698b06f-6999-4580-ac7e-b27317b686f4_50x50.jpg" alt=""></i>
+                                </span>
+                            </a>
+                        </article>
+
+                        <article class="col">
+                            <a class="product-card" href="#product-4">
+                                <span class="product-media">
+                                    <img src="images/1_c0df3076-19c1-4535-a664-270cf6e05ab5_720x.jpg"
+                                        alt="Levi's essential western denim shirt" loading="lazy" decoding="async">
+                                </span>
+                                <h3>Levi's essential western denim shirt</h3>
+                                <span class="stars" aria-label="4.5 stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star-half-stroke"></i>
+                                </span>
+                                <span class="price">$115.00</span>
+                                <span class="swatches">
+                                    <i class="active swatch"
+                                        data-full="images/1_c0df3076-19c1-4535-a664-270cf6e05ab5_720x.jpg"><img
+                                            src="images/1_c0df3076-19c1-4535-a664-270cf6e05ab5_720x.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/6_bcd1a33d-2c02-407b-a5a5-6c1b3e43199b_50x50.jpg"><img
+                                            src="images/6_bcd1a33d-2c02-407b-a5a5-6c1b3e43199b_50x50.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/7_7d379fe4-a861-4ff4-a474-15b70e999b6a_50x50.jpg"><img
+                                            src="images/7_7d379fe4-a861-4ff4-a474-15b70e999b6a_50x50.jpg" alt=""></i>
+                                    <span>+ 2</span>
+                                </span>
+                            </a>
+                        </article>
+
+                        <article class="col">
+                            <a class="product-card" href="#product-5">
+                                <span class="product-media">
+                                    <img src="images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg"
+                                        alt="Faux suede biker jacket" loading="lazy" decoding="async">
+                                </span>
+                                <h3>Faux suede biker jacket</h3>
+                                <span class="stars" aria-label="5 stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star"></i>
+                                </span>
+                                <span class="price">$60.00</span>
+                                <span class="swatches">
+                                    <i class="active swatch"
+                                        data-full="images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg"><img
+                                            src="images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/4_134c3653-e3f1-4c43-8367-086c066c1762_50x50.jpg"><img
+                                            src="images/4_134c3653-e3f1-4c43-8367-086c066c1762_50x50.jpg" alt=""></i>
+                                    <i class="swatch"
+                                        data-full="images/6_357432d4-bdfd-446f-aaff-fd28dbba3109_50x50.jpg"><img
+                                            src="images/6_357432d4-bdfd-446f-aaff-fd28dbba3109_50x50.jpg" alt=""></i>
+                                </span>
+                            </a>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="promo-banner">
+            <video class="promo-video" autoplay muted loop playsinline>
+                <source src="images/video.mp4" type="video/mp4">
+            </video>
+            <div class="promo-copy">
+                <p>New arrivals</p>
+                <h2>Autumn is Coming</h2>
+                <span>The 11 Biggest Autumn/Winter 2021 Trends</span>
+                <small>By vinovatheme&nbsp;&nbsp;|&nbsp;&nbsp;11 November 2021</small>
+                <a class="arrow-button light-button" href="#blog-section">View More</a>
+            </div>
+        </section>
+
+        <section class="section-space featured-product" id="featured-product">
+            <div class="container-fluid page-shell">
+
+                <div class="section-title compact-title">
+                    <h2>Featured Product</h2>
+                </div>
+
+                <div class="row g-5 align-items-center">
+
+                    <div class="col-lg-6">
+                        <div class="featured-gallery">
+                            <input type="radio" name="featSlide" id="fp-1" class="fp-input" checked>
+                            <input type="radio" name="featSlide" id="fp-2" class="fp-input">
+                            <input type="radio" name="featSlide" id="fp-3" class="fp-input">
+                            <input type="radio" name="featSlide" id="fp-4" class="fp-input">
+                            <input type="radio" name="featSlide" id="fp-5" class="fp-input">
+                            <input type="radio" name="featSlide" id="fp-6" class="fp-input">
+                            <input type="radio" name="featSlide" id="fp-7" class="fp-input">
+
+                            <div class="featured-photo">
+                                <div class="fp-slide fp-slide-1">
+                                    <img src="images/1_c0df3076-19c1-4535-a664-270cf6e05ab5_720x.jpg"
+                                        alt="Levi's essential western denim shirt" loading="lazy" decoding="async">
+                                </div>
+                                <div class="fp-slide fp-slide-2">
+                                    <img src="images/1_5ace9120-ca0c-4bb4-a23d-6e8eac424cee_720x.jpg"
+                                        alt="Levi's denim shirt - alternate view" loading="lazy" decoding="async">
+                                </div>
+                                <div class="fp-slide fp-slide-3">
+                                    <img src="images/1_5c0c329d-da3c-4361-a786-e33ac5ea5498_540x.jpg"
+                                        alt="Levi's denim shirt - detail" loading="lazy" decoding="async">
+                                </div>
+                                <div class="fp-slide fp-slide-4">
+                                    <img src="images/1_4b80156e-4a28-40af-a292-dc465bf35b1a_720x.jpg"
+                                        alt="Levi's denim shirt - styled look" loading="lazy" decoding="async">
+                                </div>
+                                <div class="fp-slide fp-slide-5">
+                                    <img src="images/1_7431498e-5c7a-4907-9713-12e276efcc2f_720x.jpg"
+                                        alt="Levi's denim shirt - back view" loading="lazy" decoding="async">
+                                </div>
+                                <div class="fp-slide fp-slide-6">
+                                    <img src="images/1_751dc619-60a9-4ec4-acfe-bad3a8e83ecb_900x.jpg"
+                                        alt="Levi's denim shirt - full outfit" loading="lazy" decoding="async">
+                                </div>
+                                <div class="fp-slide fp-slide-7">
+                                    <img src="images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"
+                                        alt="Levi's denim shirt - lifestyle" loading="lazy" decoding="async">
+                                </div>
+                            </div>
+
+                            <div class="fp-dots" role="tablist" aria-label="Product image selector">
+                                <label for="fp-1" aria-label="View image 1"></label>
+                                <label for="fp-2" aria-label="View image 2"></label>
+                                <label for="fp-3" aria-label="View image 3"></label>
+                                <label for="fp-4" aria-label="View image 4"></label>
+                                <label for="fp-5" aria-label="View image 5"></label>
+                                <label for="fp-6" aria-label="View image 6"></label>
+                                <label for="fp-7" aria-label="View image 7"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 offset-lg-1">
+                        <article class="product-detail">
+                            <h3>Levi's essential western denim shirt</h3>
+                            <div class="stars" aria-label="4.5 stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="detail-price">$120.00</p>
+
+                            <div class="option-group">
+                                <input type="radio" name="featColor" id="col-olive" checked>
+                                <input type="radio" name="featColor" id="col-black">
+                                <input type="radio" name="featColor" id="col-red">
+                                <input type="radio" name="featColor" id="col-white">
+                                <input type="radio" name="featColor" id="col-violet">
+                                <span class="opt-readout">Color:
+                                    <span class="ro ro-olive">darkolivegreen</span>
+                                    <span class="ro ro-black">black</span>
+                                    <span class="ro ro-red">red</span>
+                                    <span class="ro ro-white">white</span>
+                                    <span class="ro ro-violet">violet</span>
+                                </span>
+                                <div class="color-options" aria-label="Color options">
+                                    <label class="color-olive" for="col-olive" aria-label="Dark olive green"></label>
+                                    <label class="color-black" for="col-black" aria-label="Black"></label>
+                                    <label class="color-red" for="col-red" aria-label="Red"></label>
+                                    <label class="color-white" for="col-white" aria-label="White"></label>
+                                    <label class="color-violet" for="col-violet" aria-label="Violet"></label>
+                                </div>
+                            </div>
+
+                            <div class="option-group">
+                                <input type="radio" name="featSize" id="sz-xs" checked>
+                                <input type="radio" name="featSize" id="sz-s">
+                                <input type="radio" name="featSize" id="sz-m">
+                                <input type="radio" name="featSize" id="sz-l">
+                                <input type="radio" name="featSize" id="sz-xl">
+                                <span class="opt-readout">Size:
+                                    <span class="ro ro-xs">XS</span>
+                                    <span class="ro ro-s">S</span>
+                                    <span class="ro ro-m">M</span>
+                                    <span class="ro ro-l">L</span>
+                                    <span class="ro ro-xl">XL</span>
+                                </span>
+                                <div class="size-options" aria-label="Size options">
+                                    <label for="sz-xs">XS</label>
+                                    <label for="sz-s">S</label>
+                                    <label for="sz-m">M</label>
+                                    <label for="sz-l">L</label>
+                                    <label for="sz-xl">XL</label>
+                                </div>
+                            </div>
+
+                            <a class="add-bag" href="#we-love-products" role="button">Add to bag</a>
+                            <a class="paypal-button" href="#we-love-products" role="button">Pay with PayPal</a>
+
+                            <a class="size-chart" href="#sizeChartModal">
+                                <i class="fa-solid fa-ruler-horizontal"></i> SIZE CHART
+                            </a>
+
+                            <p class="product-copy">Steele's Lena Dress features a smocked bust, off the shoulder
+                                sleeves with eyelet design, and mini cut skirt with raw hem.</p>
+
+                            <ul class="care-list">
+                                <li>MACHINE WASH AT MAX.TEMP. 30Â° C - NORMAL PROCESS</li>
+                                <li>DO NOT BLEACH</li>
+                                <li>DO NOT TUMBLE DRY</li>
+                                <li>IRON AT MAX. TEMP. OF 110Â° C WITHOUT STEAM</li>
+                                <li>DO NOT DRY CLEAN</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space lookbook-section" id="shop-the-looks">
+            <div class="container-fluid page-shell">
+
+                <div class="section-title">
+                    <h2>Shop The Looks</h2>
+                    <p>Our latest endeavour features designs from around the world with materials so comfortable you
+                        won't want to wear anything else every again.</p>
+                </div>
+
+                <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-4 lookbook-grid">
+                    <div class="col"><a class="look-tile" href="#look-1"><img
+                                src="images/lb-1_88ecbdcc-c1c6-47af-9cb5-1f21ebae7c4c_720x.png" alt="Model in pink top"
+                                loading="lazy" decoding="async"><span>Quick view</span></a></div>
+                    <div class="col"><a class="look-tile" href="#look-2"><img src="images/blog-2_900x.png"
+                                alt="Model in cream lounge set" loading="lazy" decoding="async"><span>Quick
+                                view</span></a></div>
+                    <div class="col"><a class="look-tile" href="#look-3"><img
+                                src="images/lb-3_243a2a47-8869-47c2-a1b7-ea9163d96e52_720x.png"
+                                alt="Model with sunglasses" loading="lazy" decoding="async"><span>Quick view</span></a>
+                    </div>
+                    <div class="col"><a class="look-tile" href="#look-4"><img
+                                src="images/lb-4_d1d516ae-775a-453a-a97b-84c9e80f69cd_720x.png"
+                                alt="Model in beige coat" loading="lazy" decoding="async"><span>Quick view</span></a>
+                    </div>
+                    <div class="col"><a class="look-tile" href="#look-5"><img
+                                src="images/lb-5_fbd8fa3f-d8a8-4ef1-a023-c348c802ad38_720x.png" alt="Man in brown coat"
+                                loading="lazy" decoding="async"><span>Quick view</span></a></div>
+                    <div class="col"><a class="look-tile" href="#look-6"><img
+                                src="images/lb-6_a88c6dc9-2f7b-4020-96b1-f01cd6593323_720x.png"
+                                alt="Man styling layered denim" loading="lazy" decoding="async"><span>Quick
+                                view</span></a></div>
+                    <div class="col"><a class="look-tile" href="#look-7"><img
+                                src="images/lb-7_177acd91-0dbb-4e63-8fe7-2311d1c193e8_720x.png"
+                                alt="Man in denim jacket outdoors" loading="lazy" decoding="async"><span>Quick
+                                view</span></a></div>
+                    <div class="col"><a class="look-tile" href="#look-8"><img src="images/img-12-1_1920x1920.jpg"
+                                alt="Lounge outfit in pale purple" loading="lazy" decoding="async"><span>Quick
+                                view</span></a></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-space blog-section" id="blog-section">
+            <div class="container-fluid page-shell">
+
+                <div class="section-title compact-title">
+                    <h2>FROM OUR BLOG</h2>
+                </div>
+
+                <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-4">
+
+                    <article class="col">
+                        <a class="blog-card" href="#blog-1">
+                            <div class="blog-image">
+                                <img src="images/blog-1_900x.png" alt="Blog post 1">
+                            </div>
+                            <div class="blog-content">
+                                <h3>5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's Day</h3>
+                                <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we
+                                    already know it will be one to remember. ...</p>
+                                <div class="blog-meta">
+                                    <span class="author"><i class="fa-solid fa-circle-user"></i>BY VINOVA THEME</span>
+                                    <span class="date"><i class="fa-regular fa-calendar-minus"></i>03 MAR 2021</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="col">
+                        <a class="blog-card" href="#blog-2">
+                            <div class="blog-image">
+                                <img src="images/blog-2_900x.png" alt="Blog post 2">
+                            </div>
+                            <div class="blog-content">
+                                <h3>How To Be "Good With Money" According To 4 Female Financial Experts</h3>
+                                <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we
+                                    already know it will be one to remember. ...</p>
+                                <div class="blog-meta">
+                                    <span class="author"><i class="fa-solid fa-circle-user"></i>BY VINOVA THEME</span>
+                                    <span class="date"><i class="fa-regular fa-calendar-minus"></i>03 MAR 2021</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="col">
+                        <a class="blog-card" href="#blog-3">
+                            <div class="blog-image">
+                                <img src="images/blog-3_900x.png" alt="Blog post 3">
+                            </div>
+                            <div class="blog-content">
+                                <h3>This Scandi Influencer's Shoe Collaboration Is The Gift That Keeps On Giving</h3>
+                                <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we
+                                    already know it will be one to remember. ...</p>
+                                <div class="blog-meta">
+                                    <span class="author"><i class="fa-solid fa-circle-user"></i>BY VINOVA THEME</span>
+                                    <span class="date"><i class="fa-regular fa-calendar-minus"></i>03 MAR 2021</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="col">
+                        <a class="blog-card" href="#blog-4">
+                            <div class="blog-image">
+                                <img src="images/blog-4_900x.png" alt="Blog post 4">
+                            </div>
+                            <div class="blog-content">
+                                <h3>5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's Day</h3>
+                                <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we
+                                    already know it will be one to remember. ...</p>
+                                <div class="blog-meta">
+                                    <span class="author"><i class="fa-solid fa-circle-user"></i>BY VINOVA THEME</span>
+                                    <span class="date"><i class="fa-regular fa-calendar-minus"></i>03 MAR 2021</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="policy-strip">
+            <div class="container-fluid page-shell">
+                <div class="row gy-3">
+
+                    <article class="col-md-4 policy-item">
+                        <i class="fa-solid fa-truck-fast policy-icon"></i>
+                        <div class="policy-text">
+                            <p><strong>Free Shipping</strong> on all US order or order above $99</p>
+                        </div>
+                    </article>
+
+                    <article class="col-md-4 policy-item">
+                        <i class="fa-solid fa-phone-volume policy-icon"></i>
+                        <div class="policy-text">
+                            <p><strong>Support 24/7</strong> : Contact us 24 hours a day, 7 days a week</p>
+                        </div>
+                    </article>
+
+                    <article class="col-md-4 policy-item">
+                        <i class="fa-solid fa-rotate policy-icon"></i>
+                        <div class="policy-text">
+                            <p><strong>30 Days Return</strong> : Simply return it within 30 days for an exchange.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-fluid page-shell">
+
+            <div class="row gy-4 footer-main">
+
+                <section class="col-lg-3 footer-contact">
+                    <a class="footer-brand" href="#main-content">
+                        <img src="images/logo_350x.png" alt="SaleHub" width="137" height="28">
+                    </a>
+                    <p>Weâ€™re available by phone +123-456-789</p>
+                    <p>info@example.com</p>
+                    <p>Monday till Friday 10 to 6 EST</p>
+                    <div class="payment-icons" aria-label="Payment methods">
+                        <img src="images/paypal_240x.png" alt="PayPal accepted">
+                    </div>
+                </section>
+
+                <section class="col-lg-2 footer-column">
+                    <h2 class="footer-toggle">About Us</h2>
+                    <ul>
+                        <li><a href="#main-content">About Us</a></li>
+                        <li><a href="#main-content">Contact us</a></li>
+                        <li><a href="#main-content">Factories</a></li>
+                        <li><a href="#main-content">Careers</a></li>
+                        <li><a href="#main-content">Help and advice</a></li>
+                        <li><a href="#main-content">Shipping &amp; Returns</a></li>
+                        <li><a href="#main-content">Terms and conditions</a></li>
+                        <li><a href="#main-content">Refund Policy</a></li>
+                    </ul>
+                </section>
+
+                <section class="col-lg-2 footer-column">
+                    <h2 class="footer-toggle">Our Shop</h2>
+                    <ul>
+                        <li><a href="#denim-collection">New Arrivals</a></li>
+                        <li><a href="#denim-collection">Top Trending</a></li>
+                        <li><a href="#denim-collection">Autumn Collection</a></li>
+                        <li><a href="#denim-collection">Back in Stock</a></li>
+                        <li><a href="#denim-collection">Bikini Tops</a></li>
+                        <li><a href="#denim-collection">Bikini Bottoms</a></li>
+                        <li><a href="#denim-collection">Swimwear</a></li>
+                        <li><a href="#denim-collection">Denim Collection</a></li>
+                    </ul>
+                </section>
+
+                <section class="col-lg-5 newsletter">
+                    <h2>Newsletter</h2>
+                    <p>Receive our weekly newsletter.</p>
+                    <p>For dietary content, fashion insider and the best offers.</p>
+                    <form action="#" method="get">
+                        <label class="visually-hidden" for="newsletterEmail">Email address</label>
+                        <input id="newsletterEmail" name="email" type="email" placeholder="Email address">
+                        <button type="submit">Join</button>
+                    </form>
+                    <nav class="footer-social" aria-label="Social links">
+                        <a href="#main-content" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#main-content" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#main-content" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#main-content" aria-label="Vimeo"><i class="fa-brands fa-vimeo-v"></i></a>
+                        <a href="#main-content" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </nav>
+                </section>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom-wrap">
+            <div class="container-fluid page-shell">
+                <div class="footer-bottom">
+                    <p>Copyright &copy; 2021 Vinovathemes. All rights reserved.</p>
+                    <div>
+                        <a class="footer-link-btn footer-usd-btn" href="#currencyModal">USD &#9660;</a>
+                        <span class="footer-bottom-sep">|</span>
+                        <a href="#main-content">Privacy Policy</a>
+                        <span class="footer-bottom-sep">|</span>
+                        <a href="#main-content">Terms of Use</a>
+                        <span class="footer-bottom-sep">|</span>
+                        <a href="#main-content">FAQs</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a class="back-top" href="#main-content" aria-label="Back to top"></a>
+    </footer>
+
+    <div class="nojs-modal" id="sizeChartModal" role="dialog" aria-modal="true" aria-label="Size chart">
+        <a class="nojs-modal-backdrop" href="#featured-product" aria-label="Close"></a>
+        <div class="nojs-modal-box">
+            <div class="nojs-modal-header">
+                <h2><i class="fa-solid fa-ruler-horizontal"></i> SIZE CHART</h2>
+                <a class="nojs-modal-close" href="#featured-product" aria-label="Close">&times;</a>
+            </div>
+            <div class="nojs-modal-body">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Size</th>
+                            <th>Bust</th>
+                            <th>Waist</th>
+                            <th>Hip</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>XS</td>
+                            <td>32"</td>
+                            <td>24"</td>
+                            <td>34"</td>
+                        </tr>
+                        <tr>
+                            <td>S</td>
+                            <td>34"</td>
+                            <td>26"</td>
+                            <td>36"</td>
+                        </tr>
+                        <tr>
+                            <td>M</td>
+                            <td>36"</td>
+                            <td>28"</td>
+                            <td>38"</td>
+                        </tr>
+                        <tr>
+                            <td>L</td>
+                            <td>38"</td>
+                            <td>30"</td>
+                            <td>40"</td>
+                        </tr>
+                        <tr>
+                            <td>XL</td>
+                            <td>40"</td>
+                            <td>32"</td>
+                            <td>42"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="nojs-modal" id="currencyModal" role="dialog" aria-modal="true" aria-label="Select currency">
+        <a class="nojs-modal-backdrop" href="#main-content" aria-label="Close"></a>
+        <div class="nojs-modal-box" style="max-width:340px">
+            <div class="nojs-modal-header">
+                <h2><i class="fa-solid fa-coins"></i> Select Currency</h2>
+                <a class="nojs-modal-close" href="#main-content" aria-label="Close">&times;</a>
+            </div>
+            <div class="nojs-modal-body p-0">
+                <input type="radio" name="currency" id="cur-usd" checked>
+                <input type="radio" name="currency" id="cur-eur">
+                <input type="radio" name="currency" id="cur-gbp">
+                <input type="radio" name="currency" id="cur-jpy">
+                <input type="radio" name="currency" id="cur-aud">
+                <ul class="currency-list">
+                    <li>
+                        <label class="currency-option" for="cur-usd">
+                            <span class="currency-code">USD</span>
+                            <span class="currency-name">US Dollar</span>
+                            <i class="fa-solid fa-check currency-check"></i>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="currency-option" for="cur-eur">
+                            <span class="currency-code">EUR</span>
+                            <span class="currency-name">Euro</span>
+                            <i class="fa-solid fa-check currency-check"></i>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="currency-option" for="cur-gbp">
+                            <span class="currency-code">GBP</span>
+                            <span class="currency-name">British Pound</span>
+                            <i class="fa-solid fa-check currency-check"></i>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="currency-option" for="cur-jpy">
+                            <span class="currency-code">JPY</span>
+                            <span class="currency-name">Japanese Yen</span>
+                            <i class="fa-solid fa-check currency-check"></i>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="currency-option" for="cur-aud">
+                            <span class="currency-code">AUD</span>
+                            <span class="currency-name">Australian Dollar</span>
+                            <i class="fa-solid fa-check currency-check"></i>
+                        </label>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox" id="look-1" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/lb-1_88ecbdcc-c1c6-47af-9cb5-1f21ebae7c4c_720x.png"
+                alt="Model in pink top"></div>
+    </div>
+    <div class="lightbox" id="look-2" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/blog-2_900x.png" alt="Model in cream lounge set"></div>
+    </div>
+    <div class="lightbox" id="look-3" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/lb-3_243a2a47-8869-47c2-a1b7-ea9163d96e52_720x.png"
+                alt="Model with sunglasses"></div>
+    </div>
+    <div class="lightbox" id="look-4" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/lb-4_d1d516ae-775a-453a-a97b-84c9e80f69cd_720x.png"
+                alt="Model in beige coat"></div>
+    </div>
+    <div class="lightbox" id="look-5" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/lb-5_fbd8fa3f-d8a8-4ef1-a023-c348c802ad38_720x.png"
+                alt="Man in brown coat"></div>
+    </div>
+    <div class="lightbox" id="look-6" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/lb-6_a88c6dc9-2f7b-4020-96b1-f01cd6593323_720x.png"
+                alt="Man styling layered denim"></div>
+    </div>
+    <div class="lightbox" id="look-7" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/lb-7_177acd91-0dbb-4e63-8fe7-2311d1c193e8_720x.png"
+                alt="Man in denim jacket outdoors"></div>
+    </div>
+    <div class="lightbox" id="look-8" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <a class="lightbox-backdrop" href="#shop-the-looks" aria-label="Close"></a>
+        <a class="lightbox-close" href="#shop-the-looks" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/img-12-1_1920x1920.jpg" alt="Lounge outfit in pale purple">
+        </div>
+    </div>
+
+    <div class="lightbox" id="blog-1" role="dialog" aria-modal="true" aria-label="Blog article">
+        <a class="lightbox-backdrop" href="#blog-section" aria-label="Close"></a>
+        <a class="lightbox-close" href="#blog-section" aria-label="Close article"></a>
+        <div class="lightbox-blog">
+            <img class="lb-blog-img" src="images/blog-1_900x.png" alt="Blog post 1">
+            <h2>5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's Day</h2>
+            <div class="lb-meta"><span>BY VINOVA THEME</span><span>03 MAR 2021</span></div>
+            <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already know it
+                will be one to remember. Whether you're spending it with a partner, friends, or solo, these outfit ideas
+                will keep you stylish all season long. From casual chic to evening glam, there's something for every
+                occasion. Embrace bold colors, playful prints, and comfortable fabrics that make you feel confident and
+                beautiful.</p>
+        </div>
+    </div>
+    <div class="lightbox" id="blog-2" role="dialog" aria-modal="true" aria-label="Blog article">
+        <a class="lightbox-backdrop" href="#blog-section" aria-label="Close"></a>
+        <a class="lightbox-close" href="#blog-section" aria-label="Close article"></a>
+        <div class="lightbox-blog">
+            <img class="lb-blog-img" src="images/blog-2_900x.png" alt="Blog post 2">
+            <h2>How To Be "Good With Money" According To 4 Female Financial Experts</h2>
+            <div class="lb-meta"><span>BY VINOVA THEME</span><span>03 MAR 2021</span></div>
+            <p>Financial independence starts with understanding your spending habits. These four experts share practical
+                advice on budgeting, investing, and building wealth â€” all while keeping your personal style intact.
+                From
+                capsule wardrobes to smart shopping strategies, learn how fashion and finance can coexist beautifully.
+                Small changes in your daily choices can lead to significant savings over time.</p>
+        </div>
+    </div>
+    <div class="lightbox" id="blog-3" role="dialog" aria-modal="true" aria-label="Blog article">
+        <a class="lightbox-backdrop" href="#blog-section" aria-label="Close"></a>
+        <a class="lightbox-close" href="#blog-section" aria-label="Close article"></a>
+        <div class="lightbox-blog">
+            <img class="lb-blog-img" src="images/blog-3_900x.png" alt="Blog post 3">
+            <h2>This Scandi Influencer's Shoe Collaboration Is The Gift That Keeps On Giving</h2>
+            <div class="lb-meta"><span>BY VINOVA THEME</span><span>03 MAR 2021</span></div>
+            <p>Scandinavian minimalism meets bold accessory design in this exciting new collaboration. The collection
+                features clean lines, sustainable materials, and versatile silhouettes that transition effortlessly from
+                day to night. Each piece is crafted with care, combining Nordic functionality with contemporary
+                aesthetics that appeal to the modern fashion-conscious consumer.</p>
+        </div>
+    </div>
+    <div class="lightbox" id="blog-4" role="dialog" aria-modal="true" aria-label="Blog article">
+        <a class="lightbox-backdrop" href="#blog-section" aria-label="Close"></a>
+        <a class="lightbox-close" href="#blog-section" aria-label="Close article"></a>
+        <div class="lightbox-blog">
+            <img class="lb-blog-img" src="images/blog-4_900x.png" alt="Blog post 4">
+            <h2>5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's Day</h2>
+            <div class="lb-meta"><span>BY VINOVA THEME</span><span>03 MAR 2021</span></div>
+            <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already know it
+                will be one to remember. Discover the season's most wearable trends and how to style them for any
+                occasion. Mix textures, layer thoughtfully, and don't be afraid to experiment with color palettes that
+                speak to your personal aesthetic.</p>
+        </div>
+    </div>
+
+    <div class="lightbox" id="product-1" role="dialog" aria-modal="true" aria-label="Product image">
+        <a class="lightbox-backdrop" href="#we-love-products" aria-label="Close"></a>
+        <a class="lightbox-close" href="#we-love-products" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg"
+                alt="Eco Aware organic cotton top"></div>
+    </div>
+    <div class="lightbox" id="product-2" role="dialog" aria-modal="true" aria-label="Product image">
+        <a class="lightbox-backdrop" href="#we-love-products" aria-label="Close"></a>
+        <a class="lightbox-close" href="#we-love-products" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg"
+                alt="Eco aware long sleeve blouse"></div>
+    </div>
+    <div class="lightbox" id="product-3" role="dialog" aria-modal="true" aria-label="Product image">
+        <a class="lightbox-backdrop" href="#we-love-products" aria-label="Close"></a>
+        <a class="lightbox-close" href="#we-love-products" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"
+                alt="Oversized jacket with denim panels"></div>
+    </div>
+    <div class="lightbox" id="product-4" role="dialog" aria-modal="true" aria-label="Product image">
+        <a class="lightbox-backdrop" href="#we-love-products" aria-label="Close"></a>
+        <a class="lightbox-close" href="#we-love-products" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/1_c0df3076-19c1-4535-a664-270cf6e05ab5_720x.jpg"
+                alt="Levi's essential western denim shirt"></div>
+    </div>
+    <div class="lightbox" id="product-5" role="dialog" aria-modal="true" aria-label="Product image">
+        <a class="lightbox-backdrop" href="#we-love-products" aria-label="Close"></a>
+        <a class="lightbox-close" href="#we-love-products" aria-label="Close image viewer"></a>
+        <div class="lightbox-img-wrap"><img src="images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg"
+                alt="Faux suede biker jacket"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
